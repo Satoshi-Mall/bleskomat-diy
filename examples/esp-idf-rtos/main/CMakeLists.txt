@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS
+        "app_main.cpp"
+        "../src/app.cpp"
+        "../src/button.cpp"
+        "../src/coin-acceptor.cpp"
+        "../src/coin-acceptor/dg600f.cpp"
+        "../src/coin-acceptor/hx616.cpp"
+        "../src/config.cpp"
+        "../src/events.cpp"
+        "../src/logger.cpp"
+        "../src/screen.cpp"
+        "../src/screen/console.cpp"
+        "../src/util.cpp"
+    INCLUDE_DIRS
+        "."
+        "../include"
+    REQUIRES
+        driver
+        esp_timer
+        nvs_flash
+)
